@@ -1,5 +1,5 @@
-def m_to_cm(a):
+def meters_to_centimeters(a):
     return a*100
 if __name__ == "__main__":
     a = int(input("Сколько метров? "))
-    print(m_to_cm(a))
+    print(meters_to_centimeters(a))
