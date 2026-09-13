@@ -5,7 +5,7 @@ def square_digits(n):
         c=int(c)
         c=c**2
         f+=str(c)
-    return f
+    return int(f)
 if __name__ == '__main__':
     print(square_digits(3212))
     print(square_digits(2112))

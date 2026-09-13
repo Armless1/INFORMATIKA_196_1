@@ -1,11 +1,8 @@
 def sum_interval(a, b):
-    f=0
-    if a==b:
-        return a
-    else:
-        for i in range(a,b+1):
-            f += i
-
-    return f
+    n = abs( b - a ) + 1
+    return (a+b) * n // 2
 if __name__ == '__main__':
+    print(sum_interval(1, 0))
+    print(sum_interval(1, 2))
+    print(sum_interval(-1, 2))
     print(sum_interval(5, 5))
